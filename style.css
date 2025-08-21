@@ -1,0 +1,42 @@
+.bg {
+
+    background-image: url('2D Game Special Lecture Resources/Background.jpg');
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+
+
+.time {
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 35px;
+    font-weight: bold;
+    margin-left: 650px ;
+    margin-top: 50px;
+    position: absolute;
+
+
+}
+
+
+.knight {
+
+    height: 200px;
+    position: absolute;
+    margin-top: 700px;
+    margin-left: 120px;
+
+
+}
+
+
+.zombie {
+
+    height: 200px;
+    position: absolute;
+    margin-top: 700px;
+    margin-left: 1340px;
+    transform: scaleX(-1);
+
+}
+
